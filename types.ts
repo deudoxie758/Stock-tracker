@@ -4,6 +4,7 @@ export interface StockData {
     price: number;
     change: number;
     changePercent: number;
+    companyName: string;
     currency: string;
     exchange: string;
     industry: string;
